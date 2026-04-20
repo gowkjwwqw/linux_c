@@ -1,0 +1,5 @@
+ps -ef | grep a.out - find process
+kill -9 <id> - kill process with sigkill signal
+./a.out & - program in background
+fg <job_id> - translate to forward
+killall a.out - all process by name
